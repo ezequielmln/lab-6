@@ -1,4 +1,4 @@
-// LAB 5 - Formulario 
+// Formulario 
 
 const nombre = document.getElementById("name");
 const apellido = document.getElementById("lastname");
@@ -23,17 +23,18 @@ nombre.addEventListener("input", function() {actualizarCelda(0, nombre.value)});
 apellido.addEventListener("input", function() {actualizarCelda(1, apellido.value)});
 email.addEventListener("input", function() {actualizarCelda(2, email.value)});
 edad.addEventListener("input", function() {actualizarCelda(3, edad.value)});
-provincia.addEventListener("input", function() {actualizarCelda(4, provincia.value)});
-telefono.addEventListener("input", function() {actualizarCelda(5, telefono.value)});
-codigoPostal.addEventListener("input",function() {actualizarCelda(6, codigoPostal.value)});
+direccion.addEventListener("input", function() {actualizarCelda(4, direccion.value)});
+provincia.addEventListener("input", function() {actualizarCelda(5, provincia.value)});
+telefono.addEventListener("input", function() {actualizarCelda(6, telefono.value)});
+codigoPostal.addEventListener("input",function() {actualizarCelda(7, codigoPostal.value)});
 
 contacto.forEach(function(radio) {
   radio.addEventListener("change", function() {
     const seleccionado = document.querySelector("input[name='pref_contacto']:checked");
     if (seleccionado) {
-      actualizarCelda(7, seleccionado.value);
+      actualizarCelda(8, seleccionado.value);
     } else {
-      actualizarCelda(7, "");
+      actualizarCelda(8, "");
     }
   });
 });
@@ -48,7 +49,7 @@ suscripcion.forEach(function(checkbox) {
         return cb.value;
       })
       .join(", ");
-    actualizarCelda(8, seleccionados);
+    actualizarCelda(9, seleccionados);
   });
 });
 
